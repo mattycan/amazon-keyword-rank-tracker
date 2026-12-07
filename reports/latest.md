@@ -1,4 +1,4 @@
-# Amazon Keyword Rank Report — 2026-12-06
+# Amazon Keyword Rank Report — 2026-12-07
 
 Tracked with [amazon-keyword-rank-tracker](https://github.com/pangolinfoapi/amazon-keyword-rank-tracker) using the [Pangolinfo Scrape API](https://www.pangolinfo.com).
 
@@ -16,6 +16,8 @@ Tracked with [amazon-keyword-rank-tracker](https://github.com/pangolinfoapi/amaz
 
 | checked_at (UTC) | ASIN | keyword | position | organic | page |
 |---|---|---|---|---|---|
+| 2026-12-07T09:16:55+00:00 | B0GR633TZ4 | beetroot capsules | — | — | — |
+| 2026-12-07T09:16:55+00:00 | B0HCCMJCY9 | magnesium glycinate | — | — | — |
 | 2026-12-06T08:25:17+00:00 | B0GR633TZ4 | beetroot capsules | — | — | — |
 | 2026-12-06T08:25:17+00:00 | B0HCCMJCY9 | magnesium glycinate | — | — | — |
 | 2026-12-05T08:39:33+00:00 | B0GR633TZ4 | beetroot capsules | — | — | — |
@@ -214,5 +216,3 @@ Tracked with [amazon-keyword-rank-tracker](https://github.com/pangolinfoapi/amaz
 | 2026-08-31T06:24:58+00:00 | B0DYTF8L2W | bluetooth earbuds | — | — | — |
 | 2026-08-30T06:05:16+00:00 | B0DYTF8L2W | wireless earbuds | — | — | — |
 | 2026-08-30T06:05:16+00:00 | B0DYTF8L2W | bluetooth earbuds | — | — | — |
-| 2026-08-29T07:32:28+00:00 | B0DYTF8L2W | wireless earbuds | — | — | — |
-| 2026-08-29T07:32:28+00:00 | B0DYTF8L2W | bluetooth earbuds | — | — | — |
