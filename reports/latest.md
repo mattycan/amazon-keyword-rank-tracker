@@ -1,4 +1,4 @@
-# Amazon Keyword Rank Report — 2026-12-31
+# Amazon Keyword Rank Report — 2027-01-01
 
 Tracked with [amazon-keyword-rank-tracker](https://github.com/pangolinfoapi/amazon-keyword-rank-tracker) using the [Pangolinfo Scrape API](https://www.pangolinfo.com).
 
@@ -16,6 +16,8 @@ Tracked with [amazon-keyword-rank-tracker](https://github.com/pangolinfoapi/amaz
 
 | checked_at (UTC) | ASIN | keyword | position | organic | page |
 |---|---|---|---|---|---|
+| 2027-01-01T07:47:39+00:00 | B0GR633TZ4 | beetroot capsules | — | — | — |
+| 2027-01-01T07:47:39+00:00 | B0HCCMJCY9 | magnesium glycinate | — | — | — |
 | 2026-12-31T07:35:12+00:00 | B0GR633TZ4 | beetroot capsules | — | — | — |
 | 2026-12-31T07:35:12+00:00 | B0HCCMJCY9 | magnesium glycinate | — | — | — |
 | 2026-12-30T07:31:04+00:00 | B0GR633TZ4 | beetroot capsules | — | — | — |
@@ -214,5 +216,3 @@ Tracked with [amazon-keyword-rank-tracker](https://github.com/pangolinfoapi/amaz
 | 2026-09-22T01:04:23+00:00 | B0HCCMJCY9 | magnesium glycinate | — | — | — |
 | 2026-09-21T01:05:26+00:00 | B0GR633TZ4 | beetroot capsules | — | — | — |
 | 2026-09-21T01:05:26+00:00 | B0HCCMJCY9 | magnesium glycinate | — | — | — |
-| 2026-09-20T01:04:57+00:00 | B0GR633TZ4 | beetroot capsules | — | — | — |
-| 2026-09-20T01:04:57+00:00 | B0HCCMJCY9 | magnesium glycinate | — | — | — |
